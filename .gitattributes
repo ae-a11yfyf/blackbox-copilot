@@ -1,0 +1,9 @@
+# Text files are stored with LF line endings, whatever the OS of the contributor.
+* text=auto eol=lf
+
+# Binary assets
+*.exe binary
+*.ico binary
+*.png binary
+*.bfl binary
+*.bbl binary

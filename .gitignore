@@ -1,0 +1,55 @@
+# --- Python environments & caches -----------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# --- Build artifacts (PyInstaller) -----------------------------------------
+# The executable is published through GitHub Releases, never committed.
+dist/
+build/
+*.spec
+
+# --- Personal data: never published ----------------------------------------
+# Battery fleet (data/batteries.json), run logs, self-test reports
+data/
+*.log
+
+# Blackbox flight logs and their CSV exports.
+# Git on Windows ignores case, so "*.txt" also covers ".TXT" logs:
+# the two requirements files are re-included explicitly below.
+*.bfl
+*.BFL
+*.bbl
+*.BBL
+*.txt
+*.TXT
+*.csv
+!requirements.txt
+!requirements-desktop.txt
+
+# --- Secrets & local configuration -----------------------------------------
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+.claude/settings.local.json
+
+# --- OS, editors, temporary files ------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.tmp
+*.bak
+*.swp
+~$*
